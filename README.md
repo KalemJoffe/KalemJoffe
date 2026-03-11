@@ -1,16 +1,20 @@
 ## Hi there 👋
+👋 Hi, I’m Kalem Leo Joffe
 
-<!--
-**KalemJoffe/KalemJoffe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+o      🎓 Software Engineering Student at Belgium Campus iTversity 
 
-Here are some ideas to get you started:
+o      🌱 Passionate about AI, IoT, Cyber Security and Sustainable Tech 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+o       💼 Seeking internship/graduate opportunities in software development 
+
+🚀 Skills
+
+o        Programming: Python, Java, SQL
+
+o        Tools: Git, Docker, Power BI, Arduino
+
+o         Cloud: AWS, Azure, Supabase 
+
+ 📂 Projects
+
+
